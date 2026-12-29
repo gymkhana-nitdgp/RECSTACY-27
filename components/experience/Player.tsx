@@ -4,7 +4,13 @@ import { useEffect, useRef } from "react";
 
 import { useFrame, useThree } from "@react-three/fiber";
 
-import { RigidBody, CapsuleCollider, useBeforePhysicsStep, useRapier } from "@react-three/rapier";
+import {
+  interactionGroups,
+  RigidBody,
+  CapsuleCollider,
+  useBeforePhysicsStep,
+  useRapier,
+} from "@react-three/rapier";
 
 import type { RapierRigidBody, RapierCollider } from "@react-three/rapier";
 
@@ -304,6 +310,7 @@ export default function Player({
       <group ref={anchor} />
       <CapsuleCollider
         ref={colliderRef}
+        collisionGroups={interactionGroups(1, [0])}
         args={[PLAYER_CONFIG.capsuleHalfHeight, PLAYER_CONFIG.capsuleRadius]}
       />
     </RigidBody>

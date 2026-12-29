@@ -22,3 +22,13 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .atlas-print {
+    animation: ink-appear 350ms ease-out backwards;
+  }
+}
+@keyframes ink-appear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

@@ -18,7 +18,7 @@ export default function CameraControls({
 
   useEffect(() => {
     // Apply the spawn heading once, outside React canvas prop updates.
-    camera.rotation.set(0, -1.01, 0, "YXZ");
+    camera.rotation.set(0, -1.3735, 0, "YXZ");
     onReady(canvas);
     return () => onReady(null);
   }, [camera, canvas, onReady]);

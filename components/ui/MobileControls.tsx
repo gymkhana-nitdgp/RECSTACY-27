@@ -23,9 +23,9 @@ export class Stick {
     this.jump = false;
   }
 }
-type Props = { stick: Stick; pause: () => void; inspect?: () => void };
+type Props = { actionLabel: string | null; stick: Stick; pause: () => void; inspect?: () => void };
 
-export default function MobileControls({ stick, pause, inspect }: Props) {
+export default function MobileControls({ stick, pause, inspect, actionLabel }: Props) {
   const thumb = useRef<HTMLSpanElement>(null);
   const pointer = useRef<number | null>(null);
   const origin = useRef({ x: 0, y: 0, radius: 1 });
@@ -103,7 +103,7 @@ export default function MobileControls({ stick, pause, inspect }: Props) {
             }
             onClick={inspect}
           >
-            Inspect
+            {actionLabel}
           </button>
         )}
         <button

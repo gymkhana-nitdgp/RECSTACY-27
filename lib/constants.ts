@@ -1,5 +1,5 @@
 export const PLAYER_CONFIG = {
-  spawnPosition: [-3.2, 1, 3] as [number, number, number],
+  spawnPosition: [-3.2, 1, 2.1] as [number, number, number],
 
   walkSpeed: 2.1,
   sprintSpeed: 4.1,

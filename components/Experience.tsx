@@ -1,10 +1,10 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 
 import { useGameAudio } from "@/hooks/useGameAudio";
-import { archive, type Section } from "@/lib/archive";
+import { archive, type MapPoint, type Section } from "@/lib/archive";
 import InspectionPanel from "./ui/InspectionPanel";
 import MobileControls, { Stick } from "./ui/MobileControls";
 import Crosshair from "./ui/Crosshair";
@@ -32,11 +32,16 @@ export default function Experience() {
   const [speed, setSpeed] = useState(1);
 
   const active = mode === "playing" || mode === "drag";
-  const [focus, setFocus] = useState<Section | null>(null);
+  const [equipped, equip] = useState(false);
+  const [focus, setFocus] = useState<string | null>(null);
+  const interact = useRef<(() => void) | null>(null);
   const { unlock, step, levels, setLevels, toggle } = useGameAudio(
     !entered ? "ready" : paused ? "paused" : active ? "active" : "inspecting",
   );
+  const trail = useRef<MapPoint[]>([]);
+  const [route, setRoute] = useState<MapPoint[]>([]);
   const inspect = useCallback((section: Section) => {
+    if (section === "atlas") setRoute(trail.current.slice());
     setMode(section);
     if (document.pointerLockElement) document.exitPointerLock();
   }, []);
@@ -113,6 +118,10 @@ export default function Experience() {
   return (
     <main className="relative h-dvh w-screen overflow-hidden bg-black">
       <Scene
+        equipped={equipped}
+        equip={equip}
+        interact={interact}
+        trail={trail}
         stick={stick}
         mobile={mobile}
         speedMultiplier={speed}
@@ -132,18 +141,29 @@ export default function Experience() {
         <MobileControls
           stick={stick}
           pause={() => setMode("paused")}
-          inspect={focus ? () => inspect(focus) : undefined}
+          actionLabel={focus}
+          inspect={focus ? () => interact.current?.() : undefined}
         />
       )}
-      {active && <Crosshair focused={!!focus} />}
+      {active && equipped && mobile && (
+        <button
+          className="absolute top-6 left-1/2 z-30 -translate-x-1/2 rounded-full border border-amber-200/45 bg-black/60 px-4 py-3 text-sm text-amber-100"
+          onClick={() => equip(false)}
+        >
+          Return wand
+        </button>
+      )}
+      {active && <Crosshair focused={!!focus && !equipped} />}
       {active && focus && !mobile && (
         <div className="pointer-events-none absolute inset-x-0 top-[56%] z-20 text-center">
           <span className="rounded-sm border border-amber-300/40 bg-black/85 px-4 py-2 text-sm text-amber-100">
-            {archive[focus].title} · E or click to inspect
+            {focus} · E or click{equipped && " · Q to return wand"}
           </span>
         </div>
       )}
-      {mode in archive && <InspectionPanel section={mode as Section} close={resume} />}
+      {mode in archive && (
+        <InspectionPanel route={route} section={mode as Section} close={resume} />
+      )}
       {error && (!entered || paused) && (
         <div
           role="alert"

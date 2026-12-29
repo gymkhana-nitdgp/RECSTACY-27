@@ -7,11 +7,11 @@ import { Canvas } from "@react-three/fiber";
 import { Physics } from "@react-three/rapier";
 
 import type { Stick } from "../ui/MobileControls";
+import ChamberLogo from "./ChamberLogo";
 import MagicDust from "./MagicDust";
 import Room from "./Room";
 import ArchiveTargets from "./ArchiveTargets";
 import type { InteractionProps } from "@/lib/archive";
-import CandleFlame from "./CandleFlame";
 import Player from "./Player";
 import CameraControls from "./CameraControls";
 
@@ -30,6 +30,10 @@ function Scene({
   speedMultiplier,
   onReady,
   step,
+  equip,
+  equipped,
+  interact,
+  trail,
   onFocus,
   onInspect,
 }: InteractionProps & {
@@ -53,6 +57,9 @@ function Scene({
 
       <fogExp2 attach="fog" args={["#29233f", 0.083]} />
       <MagicDust mobile={mobile} />
+      <Suspense fallback={null}>
+        <ChamberLogo />
+      </Suspense>
 
       <directionalLight position={[6, 5, -1]} color="#9cafff" intensity={1.05} />
 
@@ -62,17 +69,20 @@ function Scene({
         <Physics gravity={[0, -9.81, 0]} timeStep={1 / 60} paused={!active}>
           <Room />
           <Player stick={stick} step={step} active={active} speedMultiplier={speedMultiplier} />
+          <ArchiveTargets
+            equipped={equipped}
+            equip={equip}
+            interact={interact}
+            trail={trail}
+            active={active}
+            dragLook={dragLook}
+            onFocus={onFocus}
+            onInspect={onInspect}
+          />
         </Physics>
 
         <hemisphereLight intensity={1.08} color="#c7c7ff" groundColor="#855872" />
 
-        <CandleFlame />
-        <ArchiveTargets
-          active={active}
-          dragLook={dragLook}
-          onFocus={onFocus}
-          onInspect={onInspect}
-        />
         <CameraControls active={active} dragLook={dragLook} onReady={onReady} />
       </Suspense>
     </Canvas>

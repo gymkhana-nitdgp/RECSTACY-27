@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="1140" viewBox="0 0 1000 760">
+  <title>The Chamber Atlas</title>
+  <defs>
+    <linearGradient id="fold">
+      <stop stop-color="#5c331b" stop-opacity="0"/>
+      <stop offset=".4" stop-color="#603513" stop-opacity=".15"/>
+      <stop offset=".48" stop-color="#724522" stop-opacity=".31"/>
+      <stop offset=".505" stop-color="#fffaed" stop-opacity=".6"/>
+      <stop offset=".58" stop-color="#fff4c7" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#fff5dd" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="wax" cx=".38" cy=".3" r=".74">
+      <stop stop-color="#c96043"/><stop offset=".7" stop-color="#952b20"/>
+      <stop offset=".82" stop-color="#611509"/><stop offset=".9" stop-color="#ac412b"/><stop offset="1" stop-color="#511b0e"/>
+    </radialGradient>
+    <g id="chair" fill="#edd0a1" stroke="#563317" stroke-width="1.6">
+      <path d="M-12-10Q0-15 12-10V10H-12Z"/><path d="M-10 6Q0 3 10 6M-9-9V4M9-9V4" fill="none"/>
+    </g>
+    <g id="volume" fill="#9c542d" stroke="#462715" stroke-width="1.3">
+      <path d="M-10-6H10V7H-10Z"/><path d="M-7-6V7M-4 0H7" stroke="#f6d69f"/>
+    </g>
+    <g id="flame" stroke="#6d381b" stroke-width="1.2">
+      <circle r="6" fill="#e2b768"/><circle r="3" fill="#fff1bd"/>
+      <path d="M0 0Q-7-3 1-13Q0-8 3-6Q5-3 0 0Z" fill="#ac4a1f"/>
+    </g>
+    <g id="tracery" stroke="#593115" stroke-width="1.4" fill="none">
+      <path d="M0 0Q-35-38 0-74Q35-38 0 0ZM0 0Q-19-42 0-70Q19-42 0 0Z"/>
+      <path d="M0-11V-66M-14-35H14"/>
+    </g>
+    <g id="rose">
+      <circle r="78" fill="#e0b37b" stroke="#57331f" stroke-width="3"/>
+      <circle r="72" fill="#fde6b9" stroke="#57331f" stroke-width="5" stroke-dasharray="1 4"/>
+      <use xlink:href="#tracery"/><use xlink:href="#tracery" transform="rotate(45)"/>
+      <use xlink:href="#tracery" transform="rotate(90)"/><use xlink:href="#tracery" transform="rotate(135)"/>
+      <use xlink:href="#tracery" transform="rotate(180)"/><use xlink:href="#tracery" transform="rotate(225)"/>
+      <use xlink:href="#tracery" transform="rotate(270)"/><use xlink:href="#tracery" transform="rotate(315)"/>
+      <circle r="13" fill="#9f4c23" stroke="#412619" stroke-width="2"/>
+      <circle r="7" fill="#e2bf7b" stroke="#412619"/>
+    </g>
+    <g id="pier" fill="url(#hatch)" stroke="#512a15" stroke-width="2">
+      <path d="M-13-12H13V12H-13Z"/><circle r="10"/><circle r="6"/>
+    </g>
+    <g id="study">
+      <use xlink:href="#chair" transform="translate(498 278) rotate(180)"/>
+      <use xlink:href="#chair" transform="translate(387 578) rotate(32)"/>
+      <use xlink:href="#chair" transform="translate(459 608) rotate(14)"/>
+      <use xlink:href="#volume" transform="translate(420 334) rotate(25)"/>
+      <use xlink:href="#volume" transform="translate(424 328) rotate(13)"/>
+      <use xlink:href="#volume" transform="translate(569 333) rotate(-28)"/>
+      <use xlink:href="#volume" transform="translate(577 334) rotate(-15)"/>
+      <use xlink:href="#volume" transform="translate(543 654) rotate(-14)"/>
+      <use xlink:href="#volume" transform="translate(544 649) rotate(9)"/>
+      <use xlink:href="#volume" transform="translate(469 650) rotate(25)"/>
+      <use xlink:href="#volume" transform="translate(322 578) rotate(48)"/>
+      <use xlink:href="#flame" x="450" y="338"/>
+      <use xlink:href="#flame" x="484" y="665"/>
+      <use xlink:href="#flame" x="498" y="652"/>
+      <use xlink:href="#flame" x="513" y="661"/>
+      <path d="M530 365 551 332" stroke="#501e14" stroke-width="3"/>
+      <use xlink:href="#star" transform="translate(551 332) scale(.6)"/>
+      <use xlink:href="#pier" x="320" y="361"/><use xlink:href="#pier" x="680" y="361"/>
+      <use xlink:href="#pier" x="389" y="270"/><use xlink:href="#pier" x="611" y="270"/>
+    </g>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <rect width="5" height="5" fill="#c89459"/><path d="M0 0V5" stroke="#67381c" stroke-width="2"/>
+    </pattern>
+    <pattern id="tiles" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M22 0H0V22" stroke="#995421" fill="none" opacity=".35"/><circle r="1.8" fill="#9c632e"/>
+    </pattern>
+    <path id="star" d="M0-14 3-3 12 0 3 3 0 14-3 3-12 0-3-3Z" fill="#79351c"/>
+    <g id="corner" fill="none" stroke="#662e16" stroke-width="2">
+      <path d="M23 163V62Q23 23 62 23H172M35 137Q51 70 102 52T151 34M35 35Q111 43 68 78T49 52Q80 25 91 58T58 91Q36 85 35 35Z"/>
+      <use xlink:href="#star" x="60" y="60"/>
+    </g>
+    <g id="spoke" stroke="#683215">
+      <path d="M-10 0 0-88 10 0" fill="#f9df9d"/><path d="M0 0V-88L10 0" fill="#7f351d"/>
+    </g>
+    <g id="steps" fill="none" stroke="#552b18" stroke-width="2">
+      <path d="M247 337A268 268 0 0 1 344 207L389 270A191 191 0 0 0 320 362Z" fill="#e6bd7e"/>
+      <path d="M253 322 324 352M259 308 330 340M265 295 335 330M273 282 341 321M283 268 348 312M293 256 355 303M304 244 362 294M316 232 371 285M329 220 380 277"/>
+    </g>
+    <g id="shelf" fill="#9a552d" stroke="#542610" stroke-width="2">
+      <rect x="-59" y="-22" width="118" height="44" rx="4"/>
+      <path fill="#ead199" d="M-52-16H52V16H-52Z"/>
+      <path d="M-46-16V16M-39-16V16M-31-16V16M-18-16V16M-12-16V16M-4-16V16M5-16V16M12-16V16M21-15 29 15M31-16V16M40-16V16M46-16V16"/>
+    </g>
+    <g id="seal">
+      <circle cy="2" r="17" fill="#41200c" opacity=".3"/>
+      <path d="M0-17Q12-18 16-9L18 3Q14 17 2 17L-8 16Q-19 10-17-3Q-18-16 0-17Z" fill="url(#wax)" stroke="#682712"/>
+      <circle r="13" fill="none" stroke="#ffbb77" stroke-opacity=".52"/>
+    </g>
+  </defs>
+  <g stroke="#683216" fill="none">
+    <rect x="15" y="15" width="970" height="730" stroke-width="3"/>
+    <rect x="23" y="23" width="954" height="714"/>
+    <rect x="30" y="30" width="940" height="700" stroke-dasharray="2 5"/>
+    <use xlink:href="#corner"/><use xlink:href="#corner" transform="translate(1000) scale(-1 1)"/>
+    <use xlink:href="#corner" transform="translate(0 760) scale(1 -1)"/><use xlink:href="#corner" transform="translate(1000 760) scale(-1)"/>
+    <circle cx="500" cy="425" r="291" stroke-dasharray="1 7"/>
+    <circle cx="500" cy="425" r="282" stroke-dasharray="16 4 2 4"/>
+    <path d="M408 174V43H592V174A268 268 0 0 1 727 568L645 651A268 268 0 1 1 408 174Z" fill="url(#hatch)" stroke-width="3"/>
+    <path d="M418 185V55H582V185A254 254 0 1 1 418 185Z" fill="#fff9eb" stroke-width="3"/>
+    <path d="M418 185V55H582V185A254 254 0 1 1 418 185Z" fill="url(#tiles)"/>
+    <path d="M424 62H576V94H424Z" fill="url(#tiles)"/>
+    <path d="M425 74H473M527 74H575M425 80H473M527 80H575"/>
+    <use xlink:href="#rose" transform="translate(500 79) scale(.32)"/>
+    <path d="M418 142H582M418 153H582M418 164H582M418 175H582" stroke-width="2"/>
+    <use xlink:href="#steps"/><use xlink:href="#steps" transform="translate(1000) scale(-1 1)"/>
+    <path d="M389 270Q500 201 611 270L605 280Q500 216 395 280Z" fill="url(#hatch)"/>
+    <circle cx="500" cy="425" r="151" fill="#ebdbbf" fill-opacity=".76" stroke-width="3"/>
+    <circle cx="500" cy="425" r="141" stroke-dasharray="1 4" stroke-width="5"/>
+    <circle cx="500" cy="425" r="130"/>
+    <circle cx="500" cy="425" r="154" stroke-width="6" stroke-dasharray="2 7"/>
+    <circle cx="500" cy="425" r="124" stroke-dasharray="15 4 1 4"/>
+    <circle cx="500" cy="425" r="68" stroke-dasharray="1 4"/>
+    <path d="M370 425H630M500 295V555" opacity=".38" stroke-dasharray="5 4"/>
+    <path d="M500 295 576 530 376 385H624L424 530Z" opacity=".44" stroke-width="3"/>
+    <path d="M278 565 326 545Q401 675 555 624L580 669Q389 736 278 565Z" fill="url(#hatch)" stroke-width="3"/>
+    <use xlink:href="#shelf" transform="translate(270 489) rotate(74) scale(1.32 1)"/>
+    <use xlink:href="#shelf" transform="translate(739 441) rotate(94)"/>
+    <path d="M384 333 422 295Q500 358 578 295L616 333Q500 427 384 333Z" fill="#ad6535" stroke-width="3"/>
+    <path d="M394 332 423 305Q500 364 577 305L606 332Q500 413 394 332Z" fill="#f6d49b"/>
+    <path d="M653 648 724 577 703 556 632 627Z" fill="#e8bf81" stroke-width="3"/>
+    <path d="M632 627 596 591M703 556 667 520M596 591Q633 555 668 591Q667 555 703 556" stroke-dasharray="4 3"/>
+  </g>
+  <g font-family="Georgia,serif" fill="#552612" text-anchor="middle">
+    <text x="212" y="183" font-size="39" font-style="italic">Chamber Atlas</text>
+    <path d="M104 204H319" stroke="#75351a"/>
+    <use xlink:href="#star" x="212" y="204"/>
+    <text x="212" y="230" font-size="14" letter-spacing="4">NIT DURGAPUR</text>
+    <use xlink:href="#study"/>
+    <g transform="translate(125 580)" font-size="16" font-style="italic">
+      <path d="M-78 10H78M-78 0V15M0 0V15M78 0V15" stroke="#5c3418" stroke-width="2"/>
+      <path d="M-78 5H0V10H-78Z"/>
+      <text y="36">3 metres</text>
+    </g>
+    <g transform="translate(125 405) scale(.84)">
+      <circle r="58" fill="none" stroke="#683315" stroke-width="2"/>
+      <circle r="51" fill="none" stroke="#683315" stroke-width="7" stroke-dasharray="1 4"/>
+      <g transform="rotate(45) scale(.64)"><use xlink:href="#spoke"/><use xlink:href="#spoke" transform="rotate(90)"/><use xlink:href="#spoke" transform="rotate(180)"/><use xlink:href="#spoke" transform="rotate(270)"/></g>
+      <use xlink:href="#spoke"/><use xlink:href="#spoke" transform="rotate(90)"/><use xlink:href="#spoke" transform="rotate(180)"/><use xlink:href="#spoke" transform="rotate(270)"/>
+      <circle r="10" fill="#eebf73" stroke="#663016"/><circle r="5"/>
+    </g>
+    <g font-size="19" font-style="italic">
+      <text x="500" y="125">Rose Window</text><text x="500" y="212">Upper Gallery</text>
+      <path id="reading" d="M389 425A111 111 0 0 0 611 425" fill="none"/><text font-size="20" letter-spacing="2"><textPath xlink:href="#reading" startOffset="50%">Reading Hall</textPath></text>
+      <text transform="translate(326 459) rotate(-90)">West Stacks</text>
+      <text transform="translate(674 444) rotate(90)">East Stacks</text>
+      <text transform="translate(721 657) rotate(-45)">Main Gate</text>
+    </g>
+    <!-- The legend sits outside the 291-unit compass circle. All row offsets
+         are local to the seal, including the destination and its object. -->
+    <g transform="translate(872 114)">
+      <text y="6" font-size="22" letter-spacing="4">INDEX</text>
+      <path d="M-74 23H74M-74 345H74" stroke="#75351a" stroke-width="1.6"/>
+      <use xlink:href="#star" transform="translate(0 23) scale(.56)"/>
+      <use xlink:href="#star" transform="translate(0 345) scale(.56)"/>
+      <path d="M-27 77H74M-27 130H74M-27 183H74M-27 236H74M-27 289H74" stroke="#75351a" opacity=".45"/>
+      <g font-size="20" text-anchor="start">
+        <g transform="translate(-56 50)">
+          <use xlink:href="#seal"/><text y="6" font-size="17" text-anchor="middle" fill="#ffebbf">I</text>
+          <text x="28" y="-2" font-weight="bold">Contact Us</text>
+          <text x="28" y="17" font-size="16" font-style="italic">Winged letter</text>
+        </g>
+        <g transform="translate(-56 103)">
+          <use xlink:href="#seal"/><text y="6" font-size="17" text-anchor="middle" fill="#ffebbf">II</text>
+          <text x="28" y="-2" font-weight="bold">Itinerary</text>
+          <text x="28" y="17" font-size="16" font-style="italic">Hourglass</text>
+        </g>
+        <g transform="translate(-56 156)">
+          <use xlink:href="#seal"/><text y="6" font-size="17" text-anchor="middle" fill="#ffebbf">III</text>
+          <text x="28" y="-2" font-weight="bold">Events</text>
+          <text x="28" y="17" font-size="16" font-style="italic">Lyre</text>
+        </g>
+        <g transform="translate(-56 209)">
+          <use xlink:href="#seal"/><text y="6" font-size="17" text-anchor="middle" fill="#ffebbf">IV</text>
+          <text x="28" y="-2" font-weight="bold">Sponsors</text>
+          <text x="28" y="17" font-size="16" font-style="italic">Main gate</text>
+        </g>
+        <g transform="translate(-56 262)">
+          <use xlink:href="#seal"/><text y="6" font-size="17" text-anchor="middle" fill="#ffebbf">V</text>
+          <text x="28" y="-2" font-weight="bold">About Us</text>
+          <text x="28" y="17" font-size="16" font-style="italic">Magic book</text>
+        </g>
+        <g transform="translate(-56 315)">
+          <use xlink:href="#seal"/><text y="6" font-size="17" text-anchor="middle" fill="#ffebbf">VI</text>
+          <text x="28" y="-2" font-weight="bold">Artists</text>
+          <text x="28" y="17" font-size="16" font-style="italic">Framed staff</text>
+        </g>
+      </g>
+    </g>
+    <g fill="#ffebbf" font-size="17">
+      <use xlink:href="#seal" x="500" y="79"/><text x="500" y="85">V</text>
+      <use xlink:href="#seal" x="680" y="605"/><text x="680" y="611">IV</text>
+      <use xlink:href="#seal" x="478" y="346"/><text x="478" y="352">I</text>
+      <use xlink:href="#seal" x="283" y="496"/><text x="283" y="502">II</text>
+      <use xlink:href="#seal" x="737" y="441"/><text x="737" y="447">III</text>
+      <use xlink:href="#seal" x="383" y="198"/><text x="383" y="204">VI</text>
+    </g>
+    <g transform="translate(872 550)">
+      <g fill="none" stroke="#67351b" stroke-width="1.2">
+        <circle r="54" stroke-dasharray="2 5"/>
+        <circle r="68"/><circle r="62" stroke-dasharray="1 4"/>
+        <path d="M-73 0H-56M56 0H73M0-73V-56M0 56V73M-48-48 48 48M48-48-48 48" stroke-dasharray="3 6"/>
+      </g>
+      <text y="95" font-size="15" letter-spacing="2">LUNAR DIAL</text>
+    </g>
+    <text x="500" y="721" font-size="13" letter-spacing="4">FOLIO XLVII · MMXXVII</text>
+  </g>
+  <!-- Creases follow the actual hinges of the double gate fold. -->
+  <g fill="url(#fold)">
+    <rect x="140" y="10" width="53" height="740"/>
+    <rect x="-360" y="10" width="53" height="740" transform="scale(-1 1)"/>
+    <rect x="640" y="10" width="53" height="740"/>
+    <rect x="-860" y="10" width="53" height="740" transform="scale(-1 1)"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="666" height="1520" viewBox="0 0 333 760">
+  <title>Chamber Atlas folded cover</title>
+  <defs>
+    <pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(33)">
+      <path d="M0 0V5" stroke="#582511" stroke-width="2"/>
+    </pattern>
+    <path id="spark" d="M0-14 3-3 12 0 3 3 0 14-3 3-12 0-3-3Z" fill="#842d19"/>
+    <g id="wing" stroke="#55200f" fill="none" stroke-width="2">
+      <path d="M25 617V241Q25 123 166.5 46M33 617V244Q33 130 166.5 55"/>
+      <path d="M44 310V238Q44 136 166.5 70M39 176Q12 73 91 51C147 33 95 115 67 90S71 55 80 72Q83 81 72 78"/>
+      <path d="M25 644Q25 724 118 724C158 724 140 659 103 685S128 718 121 697M35 631Q47 692 92 709"/>
+      <path d="M166.5 350Q76 402 76 488V600H166.5M166.5 360Q85 411 85 490V593H166.5"/>
+      <path d="M99 593V490Q99 424 166.5 379V593Z" fill="url(#lines)"/>
+      <path d="M54 599V428H74V599ZM48 428L64 357 80 428ZM53 417H75M53 441H75M55 550H75M60 470V511M67 470V511"/>
+      <path d="M43 600H166.5M50 609H166.5M60 619H166.5M73 630H166.5M89 643H166.5"/>
+      <path d="M121 590V483Q121 447 166.5 425M135 590V484Q135 455 166.5 442"/>
+      <use xlink:href="#spark" x="64" y="324"/><use xlink:href="#spark" x="55" y="56"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#682910">
+    <rect x="9" y="9" width="315" height="742" stroke-width="4"/>
+    <rect x="16" y="16" width="301" height="728"/>
+    <rect x="21" y="21" width="291" height="718" stroke-dasharray="2 4"/>
+    <use xlink:href="#wing"/><use xlink:href="#wing" transform="translate(333) scale(-1 1)"/>
+    <circle cx="166.5" cy="145" r="59"/><circle cx="166.5" cy="145" r="55" stroke-dasharray="1 4" stroke-width="3"/>
+    <path d="M43 586V481M290 586V481M42 349 36 395M291 349 297 395" stroke-dasharray="2 5"/>
+    <path d="M85 324H248M84 329H249"/>
+  </g>
+  <g text-anchor="middle" fill="#571c0a" font-family="Georgia,serif">
+    <text x="166.5" y="315" font-size="16" letter-spacing="3">CHAMBER ATLAS</text>
+    <text x="166.5" y="670" font-size="15" letter-spacing="4">MMXXVII</text>
+    <use xlink:href="#spark" x="166.5" y="703"/>
+  </g>
+  <path d="M163 8V752" stroke="#fff3c1" stroke-width="4" opacity=".45"/>
+  <path d="M167 8V752" stroke="#4d1f0b" stroke-width="3" opacity=".8"/>
+  <path d="M171 8V752" stroke="#81451b" stroke-width="5" opacity=".25"/>
+</svg>

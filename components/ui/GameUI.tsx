@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+import { emblemSrc } from "@/lib/branding";
 import type { Levels } from "@/lib/gameAudio";
 import Link from "next/link";
 import { useState } from "react";
@@ -35,6 +37,14 @@ export default function GameUI({
       className="absolute inset-0 z-50 flex overflow-y-auto items-center-safe justify-center bg-[#08070c]/85 px-4 backdrop-blur-md"
     >
       <div className="w-full max-w-lg rounded-2xl border border-amber-100/10 bg-[#15121b] p-7 text-white shadow-2xl">
+        <Image
+          src={emblemSrc}
+          alt="RECstacy"
+          width={56}
+          height={56}
+          className="float-right ml-2 rounded-full"
+          unoptimized
+        />
         <p className="text-[10px] tracking-[0.4em] text-amber-400">THE ARCANE ARCHIVES</p>
 
         <h1 className="mt-3 font-serif text-4xl">Exploration Paused</h1>
@@ -125,10 +135,22 @@ export default function GameUI({
               <p>SHIFT — Sprint</p>
               <p>ESC — Pause</p>
               <p>M — Mute sound</p>
-              <p>E / Click — Inspect</p>
+              <p>E / Click — Interact</p>
               <p className="col-span-2">
-                Look for gold diamonds above the open book, scrolls and framed staff. Move closer to
-                inspect.
+                Tap, click or press E to pick up any closed book on a shelf or table, then aim and
+                repeat to throw it. Press Q to drop it. Use the same interaction to blow out or
+                relight a candle.
+              </p>
+              <p className="col-span-2">
+                Pick up the blue-tipped wand beside the atlas. Aim and interact to cast a spell.
+                Spells toss books and toggle candle flames. Press Q or tap Return wand to put it
+                back.
+              </p>
+              <p className="col-span-2">
+                The left shelf’s hourglass opens Itinerary. The right shelf’s lyre opens Events.
+                Inspect the winged letter on the central desk for Contact Us, or unfold the atlas to
+                find your way. The enchanted book under the window opens About Us, the staff opens
+                Artists and the gate opens Sponsors.
               </p>
             </div>
           )}
